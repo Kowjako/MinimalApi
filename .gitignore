@@ -1,0 +1,12 @@
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+.env
+.env.*
+appsettings.Local.json
